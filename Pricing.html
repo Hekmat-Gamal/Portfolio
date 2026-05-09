@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing Plans | Hekmat Gamal</title>
+    <meta
+      name="description"
+      content="View pricing plans for web development services by Hekmat Gamal. Choose from Basic, Balance, PRO, and Custom tailored solutions."
+    />
+    <link rel="stylesheet" href="pricingStyle.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      if (localStorage.getItem('theme') === 'light') {
+        document.documentElement.classList.add('light-theme');
+      }
+    </script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="./index.html" class="nav-link" id="nav-back"
+        ><i data-lucide="arrow-left"></i> Back to Portfolio</a
+      >
+      <div style="display: flex; align-items: center; gap: 1.5rem;">
+        <button class="icon-btn theme-toggle" aria-label="Toggle theme" style="background:transparent; border:none; color:var(--text-main); font-size:1.5rem; cursor:pointer;"><i data-lucide="moon"></i></button>
+        <a href="./index.html" class="logo" id="nav-logo">HG</a>
+      </div>
+    </nav>
+
+    <main class="pricing-container">
+      <header class="pricing-header">
+        <h1 class="glow-text">Choose Your Plan</h1>
+        <p>
+          No hidden fees. Every plan is scoped to deliver real value — from a
+          simple landing page to a full enterprise system.
+        </p>
+      </header>
+
+      <div class="pricing-grid">
+        <!-- Basic Plan -->
+        <div class="pricing-card" id="card-basic">
+          <div class="card-header">
+            <h2>Basic</h2>
+            <div class="card-price"><span class="currency">$</span>5 - 20 </div>
+            <p>Perfect for small landing pages and simple static websites.</p>
+          </div>
+          <div class="card-features">
+            <ul>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Up to 3–6 Pages
+              </li>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Responsive Design
+              </li>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Contact Form
+              </li>
+
+              </li>
+            </ul>
+          </div>
+          <div class="card-action">
+            <a href="./index.html" class="btn btn-outline" id="btn-basic"
+              >Get Started</a
+            >
+          </div>
+        </div>
+
+        <!-- Balance Plan -->
+        <div class="pricing-card featured" id="card-balance">
+          <div class="popular-badge">Most Popular</div>
+          <div class="card-header">
+            <h2>Balance</h2>
+            <div class="card-price"><span class="currency">$</span>40 - 70</div>
+            <p>
+              Ideal for business websites with database and user management.
+            </p>
+          </div>
+          <div class="card-features">
+            <ul>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Up to 5 Pages
+              </li>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Everything in Basic
+              </li>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> React.js Components
+              </li>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> User Authentication
+              </li>
+
+            </ul>
+          </div>
+          <div class="card-action">
+            <a href="#contact" class="btn btn-primary" id="btn-balance"
+              >Get Started</a
+            >
+          </div>
+        </div>
+
+        <!-- PRO Plan -->
+        <div class="pricing-card" id="card-pro">
+          <div class="card-header">
+            <h2>PRO</h2>
+            <div class="card-price"><span class="currency">$</span>80 - 120</div>
+            <p>
+              Full-stack web application with API, dashboard
+            </p>
+          </div>
+          <div class="card-features">
+            <ul>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Everything in Balance
+              </li>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Unlimited Pages
+              </li>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> RESTful API Development
+              </li>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Admin Dashboard
+              </li>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Payment Gateway (Stripe)
+              </li>
+            </ul>
+          </div>
+          <div class="card-action">
+            <a href="#contact" class="btn btn-outline" id="btn-pro"
+              >Get Started</a
+            >
+          </div>
+        </div>
+
+        <!-- Custom Plan -->
+        <div class="pricing-card custom-card" id="card-custom">
+          <div class="card-header">
+            <h2>Custom</h2>
+            <div class="card-price" style="font-size: 2rem;">Let's Talk</div>
+            <p>
+              Tailored solutions for complex enterprise projects with unique
+              requirements.
+            </p>
+          </div>
+          <div class="card-features">
+            <ul>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Everything in PRO
+              </li>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Custom Architecture
+              </li>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Redis Caching
+              </li>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Priority Support
+              </li>
+              <li class="active">
+                <i data-lucide="check-circle-2"></i> Dedicated Maintenance
+              </li>
+            </ul>
+          </div>
+          <div class="card-action">
+            <a href="./index.html" class="btn btn-outline" id="btn-custom"
+              >Contact Me</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <section class="cta-section">
+        <h2>Not Sure Which Plan Fits?</h2>
+        <p>
+          Reach out and we'll figure out the best scope and budget together.
+        </p>
+        <div class="cta-buttons">
+          <a href="./index.html" class="btn btn-primary" id="btn-cta-contact"
+            >Contact Me</a
+          >
+          <a href="./index.html" class="btn btn-secondary" id="btn-cta-back"
+            >Back to Portfolio</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <script>
+      if (localStorage.getItem('theme') === 'light') {
+          const icon = document.querySelector('.theme-toggle i');
+          if (icon) icon.setAttribute('data-lucide', 'sun');
+      }
+      lucide.createIcons();
+
+      document.querySelector('.theme-toggle').addEventListener('click', (e) => {
+          document.documentElement.classList.toggle('light-theme');
+          const isLight = document.documentElement.classList.contains('light-theme');
+          localStorage.setItem('theme', isLight ? 'light' : 'dark');
+          
+          e.currentTarget.innerHTML = isLight ? '<i data-lucide="sun"></i>' : '<i data-lucide="moon"></i>';
+          lucide.createIcons();
+      });
+    </script>
+  </body>
+</html>
